@@ -4,7 +4,7 @@
 
 **Team Five's CSC440 Final Project Repo**
 
-*This readme contains recomendations related to workflow and best practice for dev.*
+*This file contains recommendations related to workflow and best practice for dev.*
 
 ## How?
 
